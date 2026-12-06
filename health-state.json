@@ -9,7 +9,7 @@
       "last_status": "可用"
     },
     "13413.kstore.vip": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_status": "异常"
     },
     "175.27.166.236": {
@@ -42,7 +42,7 @@
     },
     "api.bileizhen.top": {
       "consecutive_failures": 0,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "api.bugpk.com": {
       "consecutive_failures": 0,
@@ -81,8 +81,8 @@
       "last_status": "异常"
     },
     "api.nki.pw": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "api.qishui.com": {
       "consecutive_failures": 0,
@@ -169,8 +169,8 @@
       "last_status": "异常"
     },
     "lxmusicapi.onrender.com": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "m-api.ceseet.me": {
       "consecutive_failures": 0,
@@ -325,7 +325,7 @@
     "grass": "异常",
     "helloworld": "可用",
     "huanyin": "可用",
-    "huibq": "可用",
+    "huibq": "异常",
     "hyw": "可用",
     "ikun": "失效",
     "jiexiang": "可用",
@@ -336,5 +336,5 @@
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-06 06:58"
+  "updated_at": "2026-12-07 07:08"
 }
