@@ -1,7 +1,7 @@
 {
   "hosts": {
     "103.79.184.97": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_status": "异常"
     },
     "106.55.0.102": {
@@ -81,8 +81,8 @@
       "last_status": "异常"
     },
     "api.nki.pw": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_status": "可用"
     },
     "api.qishui.com": {
       "consecutive_failures": 0,
@@ -122,7 +122,7 @@
     },
     "api.yunmge.com": {
       "consecutive_failures": 0,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "api.yutangxiaowu.cn": {
       "consecutive_failures": 0,
@@ -142,7 +142,7 @@
     },
     "cyapi.top": {
       "consecutive_failures": 0,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "dl.stream.qqmusic.qq.com": {
       "consecutive_failures": 0,
@@ -229,8 +229,8 @@
       "last_status": "异常"
     },
     "ncm.kangqiovo.com": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_status": "可用"
     },
     "nmobi.kuwo.cn": {
       "consecutive_failures": 0,
@@ -297,8 +297,8 @@
       "last_status": "可用"
     },
     "yinyue.haitangw.net": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_status": "可用"
     },
     "yy.zddyr.top": {
       "consecutive_failures": 2,
@@ -318,7 +318,7 @@
     }
   },
   "sources": {
-    "changqing": "异常",
+    "changqing": "可用",
     "feichangdao": "可用",
     "fish": "可用",
     "flower": "异常",
@@ -336,5 +336,5 @@
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-10 14:41"
+  "updated_at": "2026-12-11 16:24"
 }
